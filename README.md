@@ -6,7 +6,7 @@ Built using WPF and C#, this OOBE is designed to replicate Windows Longhorn Buil
 ## System requirements (target)
 - Windows XP SP2
 - .NET Framework 3.5
-- 400MHz Pentium Processor or equivalent
+- 400MHz Pentium III Processor or equivalent
 - 128MB RAM
 
 ## Build prequisites
